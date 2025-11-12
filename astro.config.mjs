@@ -8,5 +8,7 @@ import robotsTxt from 'astro-robots-txt';
 // https://astro.build/config
 export default defineConfig({
   integrations: [sitemap(), compress(), compressor(), robotsTxt()],
-  site: SITE.url
+  site: 'https://yamaneko9.github.io/github-vjezgbku',
+  base: '/github-vjezgbku',
+  outDir: 'dist',
 });
