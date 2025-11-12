@@ -1,0 +1,36 @@
+---
+  // src/pages/about.astro
+
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+  <title>About me</title>
+</head>
+<body>
+  <Header />
+  <main>
+    <section>
+      <h2>About me</h2>
+      <p>プログラミングが趣味の学生です</p>
+    </section>
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Astro</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>メールでお問い合わせください：<a href="mailto:example@example.com">example.example.com</a></p>
+    </section>
+  </main>
+  <Footer />
+</body>
+</html>
